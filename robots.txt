@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://sammokhftc.github.io/tatzi-intro/sitemap.xml
