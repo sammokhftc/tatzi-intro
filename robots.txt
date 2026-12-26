@@ -1,1 +1,3 @@
-User-agent: *Allow: /Sitemap: https://tatzihk.github.io/tatzi-intro/sitemap.xml
+User-agent: *
+Allow: /
+Sitemap: https://tatzihk.github.io/tatzi-intro/sitemap.xml
